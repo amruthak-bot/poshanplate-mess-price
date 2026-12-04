@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>PoshanPlate Canteen · Max-price copy</title><link rel="stylesheet" href="main.css?v=1"></head>
+<body><div id="root"></div><script src="main.js?v=1"></script>
+<script>
+// Self-refresh safeguard: reload once per session if a stale main.js was served.
+(function () {
+  window.addEventListener('load', function () {
+    setTimeout(function () {
+      try {
+        var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('mess-price build 1') === 0;
+        if (!ok && !sessionStorage.getItem('ppp-reload1')) {
+          sessionStorage.setItem('ppp-reload1', '1');
+          location.reload();
+        }
+      } catch (e) { /* ignore */ }
+    }, 4000);
+  });
+})();
+</script>
+</body></html>
