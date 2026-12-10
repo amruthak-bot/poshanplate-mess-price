@@ -1,18 +1,18 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PoshanPlate Mess · Student interface copy</title>
-<link rel="stylesheet" href="main.css?v=3">
+<link rel="stylesheet" href="main.css?v=5">
 <script>
 // Self-refresh safeguard: if a stale main.js (an older build) loaded, reload once per session.
 // Files are versioned by ?v=N (not a timestamp), so repeat visits reuse the browser cache.
 window.addEventListener('load', function () {
   setTimeout(function () {
     try {
-      var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('student build 2') === 0;
-      if (!ok && !sessionStorage.getItem('pps-reload2')) { sessionStorage.setItem('pps-reload2', '1'); location.reload(); }
+      var ok = typeof window.POSHAN_BUILD === 'string' && window.POSHAN_BUILD.indexOf('student build 4') === 0;
+      if (!ok && !sessionStorage.getItem('pps-reload4')) { sessionStorage.setItem('pps-reload4', '1'); location.reload(); }
     } catch (e) { /* ignore */ }
   }, 4000);
 });
 </script>
 </head>
-<body><div id="root"></div><script src="main.js?v=3" defer></script></body></html>
+<body><div id="root"></div><script src="main.js?v=5" defer></script></body></html>
